@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom small styles to mimic the dark neumorphism look */
+body {
+  @apply bg-gradient-to-br from-indigo-50 via-white to-pink-50;
+}
+
+@import './neumorphism.css';
